@@ -1,7 +1,7 @@
 import telebot
 
 # تم وضع التوكن الخاص بالتجربة هنا مباشرة
-BOT_TOKEN = "8976029033:AAGpubhZiThvzcKsehDSbK-w6YzgHrPUFiE"
+BOT_TOKEN = "8976029033:AAE-7Odyb26ytOlh7yO2u_Mg82k6jcq1iSE"
 
 bot = telebot.TeleBot(BOT_TOKEN)
 
